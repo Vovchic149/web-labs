@@ -1,0 +1,61 @@
+@use "variables" as v;
+
+.sensor-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: v.$space-md;
+  align-items: center;
+  margin-bottom: v.$space-md;
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: v.$space-sm;
+  }
+
+  select {
+    padding: 6px;
+    border: 1px solid v.$color-border;
+    border-radius: v.$radius;
+  }
+}
+
+.sensor-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$space-md;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.sensor-card {
+  padding: v.$space-md;
+  background: v.$color-white;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius;
+
+  h3,
+  p {
+    margin: 0 0 v.$space-sm;
+  }
+
+  &--normal {
+    border-left: 4px solid v.$color-success;
+  }
+
+  &--warning {
+    border-left: 4px solid #f0a500;
+    background: #fff9e6;
+  }
+
+  &--critical {
+    border-left: 4px solid v.$color-danger;
+    background: v.$color-warning-bg;
+  }
+}
