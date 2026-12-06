@@ -1,0 +1,168 @@
+@use "variables" as v;
+@use "mixins" as m;
+
+.button {
+  display: inline-block;
+  padding: v.$space-sm v.$space-lg;
+  color: v.$color-white;
+  background: v.$color-primary;
+  border: 0;
+  border-radius: v.$radius;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s;
+
+  &:hover {
+    background: v.$color-primary-dark;
+  }
+}
+
+.card {
+  @include m.flex-column(v.$space-sm);
+  padding: v.$space-md;
+  background: v.$color-white;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius;
+
+  h3 {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  p {
+    margin: 0;
+    color: v.$color-muted;
+  }
+
+  &__value {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: v.$color-primary-dark;
+  }
+}
+
+.monitoring-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$space-md;
+
+  @include m.respond-to(v.$bp-tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include m.respond-to(v.$bp-desktop) {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$space-md;
+
+  @include m.respond-to(v.$bp-tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include m.respond-to(v.$bp-desktop) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.warning {
+  width: 100%;
+  padding: v.$space-md;
+  background: v.$color-warning-bg;
+  border: 1px solid v.$color-danger;
+  border-radius: v.$radius;
+
+  h2 {
+    margin-top: 0;
+    color: v.$color-danger;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    background: v.$color-white;
+  }
+
+  th,
+  td {
+    padding: v.$space-sm v.$space-md;
+    border: 1px solid v.$color-border;
+    text-align: left;
+  }
+
+  th {
+    background: v.$color-primary;
+    color: v.$color-white;
+  }
+}
+
+.status-ok {
+  color: v.$color-success;
+  font-weight: bold;
+}
+
+.status-bad {
+  color: v.$color-danger;
+  font-weight: bold;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$space-md;
+
+  @include m.respond-to(v.$bp-desktop) {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+
+  &__fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: v.$space-md;
+
+    @include m.respond-to(v.$bp-tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__group {
+    @include m.flex-column(v.$space-xs);
+  }
+
+  &__description {
+    @include m.flex-column(v.$space-xs);
+
+    @include m.respond-to(v.$bp-tablet) {
+      grid-column: 1 / -1;
+    }
+
+    @include m.respond-to(v.$bp-desktop) {
+      grid-column: auto;
+    }
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: v.$space-sm;
+    border: 1px solid v.$color-border;
+    border-radius: v.$radius;
+  }
+}
