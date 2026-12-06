@@ -1,0 +1,59 @@
+.sensors-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .sensors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .sensors-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.sensor-card {
+  padding: 16px;
+  background: #ffffff;
+  border: 2px solid #d6e2ec;
+  border-radius: 6px;
+}
+
+.sensor-card h3,
+.sensor-card p {
+  margin: 0 0 8px;
+}
+
+.sensor-card__level {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.sensor-card.normal {
+  border-color: #188a45;
+}
+
+.sensor-card.warning {
+  border-color: #f0a500;
+  background: #fff9e6;
+}
+
+.sensor-card.critical {
+  border-color: #e53935;
+  background: #fff4f3;
+}
+
+.sensor-card__form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sensor-card__form input {
+  width: 100%;
+  padding: 6px;
+}
