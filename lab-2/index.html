@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Акустична варта — моніторинг шумового забруднення</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="site-title">Акустична варта</h1>
+    <p class="slogan">Професійний моніторинг шумового забруднення міських територій</p>
+    <nav class="main-nav">
+      <a href="#intro" class="nav-link">Про нас</a>
+      <a href="#monitoring" class="nav-link">Моніторинг</a>
+      <a href="#services" class="nav-link">Напрямки</a>
+      <a href="#log" class="nav-link">Вимірювання</a>
+      <a href="#order" class="nav-link">Замовити</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro" class="section">
+      <h2>Про компанію</h2>
+      <p id="company-description">«Акустична варта» встановлює тимчасові акустичні датчики, проводить вимірювання рівня шуму та формує зрозумілі звіти для житлових комплексів, офісних центрів, підприємств, міських просторів та організаторів масових заходів.</p>
+      <p>Ми працюємо за принципом «виміряти, а не здогадуватися»: кожен висновок підтверджений даними з каліброваних приладів.</p>
+      <div class="sensor-icon" title="Акустичний датчик"></div>
+    </section>
+
+    <section id="monitoring" class="section">
+      <h2>Поточний моніторинг</h2>
+      <div class="card measurement-card">
+        <span class="status-badge">Активний</span>
+        <h3>ЖК «Левандівка Парк»</h3>
+        <p>Середній рівень: <strong class="level">58 дБ</strong></p>
+        <p>Період: 1–7 грудня 2026</p>
+        <p>Кількість точок: 6</p>
+      </div>
+      <div class="card measurement-card">
+        <span class="status-badge">Активний</span>
+        <h3>Бізнес-центр «Форум»</h3>
+        <p>Середній рівень: <strong class="level">46 дБ</strong></p>
+        <p>Період: 3–10 грудня 2026</p>
+        <p>Кількість точок: 4</p>
+      </div>
+      <div class="card measurement-card">
+        <span class="status-badge">Завершено</span>
+        <h3>Площа Ринок</h3>
+        <p>Середній рівень: <strong class="level">71 дБ</strong></p>
+        <p>Період: 20–27 листопада 2026</p>
+        <p>Кількість точок: 9</p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Напрямки роботи</h2>
+      <article class="card service-card">
+        <h3>Житлові комплекси</h3>
+        <p>Вимірювання нічного та денного шуму, підготовка документів для звернень.</p>
+      </article>
+      <article class="card service-card">
+        <h3>Офісні центри</h3>
+        <p>Оцінка комфорту робочих місць та впливу інженерного обладнання.</p>
+      </article>
+      <article class="card service-card">
+        <h3>Підприємства</h3>
+        <p>Контроль нормативів шуму на межі санітарної зони.</p>
+      </article>
+      <article class="card service-card">
+        <h3>Масові заходи</h3>
+        <p>Моніторинг рівня звуку під час концертів і фестивалів у реальному часі.</p>
+      </article>
+    </section>
+
+    <aside class="warning" id="warning">
+      <span class="status-mark">!</span>
+      <h2>Попередження</h2>
+      <p>Тривала дія шуму понад 70 дБ шкодить слуху. Нічні норми для житла — не більше 40 дБ.</p>
+    </aside>
+
+    <section id="log" class="section">
+      <h2>Останні вимірювання</h2>
+      <table class="log-table">
+        <thead>
+          <tr><th>Дата</th><th>Місце</th><th>Рівень</th><th>Статус</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>06.12.2026</td><td>вул. Сонячна</td><td>52 дБ</td><td class="ok">Норма</td></tr>
+          <tr><td>05.12.2026</td><td>пр. Свободи</td><td>74 дБ</td><td class="bad">Перевищення</td></tr>
+          <tr><td>04.12.2026</td><td>вул. Городоцька</td><td>68 дБ</td><td class="bad">Перевищення</td></tr>
+          <tr><td>03.12.2026</td><td>Стрийський парк</td><td>44 дБ</td><td class="ok">Норма</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="order" class="section">
+      <h2>Замовити дослідження</h2>
+      <form action="#" method="get" class="order-form">
+        <p>
+          <label for="client-name">Ім'я:</label>
+          <input type="text" id="client-name" name="name" required>
+        </p>
+        <p>
+          <label for="client-email">Email:</label>
+          <input type="email" id="client-email" name="email" required>
+        </p>
+        <p>
+          <label for="object-type">Тип об'єкта:</label>
+          <select id="object-type" name="object">
+            <option>Житловий комплекс</option>
+            <option>Офісний центр</option>
+            <option>Підприємство</option>
+            <option>Міський простір</option>
+            <option>Масовий захід</option>
+          </select>
+        </p>
+        <p>
+          <label for="period">Період:</label>
+          <input type="text" id="period" name="period" placeholder="напр., 7 днів">
+        </p>
+        <p>
+          <label for="details">Опис:</label>
+          <textarea id="details" name="details" rows="4"></textarea>
+        </p>
+        <button type="submit" class="order-button">Надіслати заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Акустична варта · info@acoustic-watch.example · +380 32 000 00 00</p>
+    <p>© 2026</p>
+  </footer>
+</body>
+</html>
