@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Акустична варта — JavaScript, цикли та функції</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="./js/monitoring.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <h1 class="header__logo">Акустична варта</h1>
+      <nav class="nav">
+        <a class="nav__link" href="#monitoring">Моніторинг</a>
+        <a class="nav__link" href="#services">Напрями роботи</a>
+        <a class="nav__link" href="#log">Вимірювання</a>
+        <a class="nav__link" href="#order">Замовити</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero__text">
+        <h1>Вимірюємо шум міста, щоб ви жили у тиші</h1>
+        <p>«Акустична варта» встановлює тимчасові акустичні датчики, проводить вимірювання рівня шуму та формує зрозумілі звіти для житлових комплексів, офісів, підприємств та організаторів заходів.</p>
+        <a class="button" href="#order">Замовити дослідження</a>
+      </div>
+      <div class="hero__image">
+        <img src="assets/images/hero.svg" alt="Звукові хвилі та позначка рівня шуму в децибелах" width="800" height="500">
+      </div>
+    </section>
+
+    <section class="section" id="monitoring">
+      <div class="container">
+        <h2>Поточний моніторинг</h2>
+        <div class="monitoring-grid">
+          <article class="card">
+            <h3>Об'єкт</h3>
+            <p class="card__value">ЖК «Левандівка»</p>
+            <p>Житловий комплекс</p>
+          </article>
+          <article class="card">
+            <h3>Статус</h3>
+            <p class="card__value">Активний</p>
+            <p>Датчики працюють</p>
+          </article>
+          <article class="card">
+            <h3>Середній рівень</h3>
+            <p class="card__value">58 дБ</p>
+            <p>За останні 24 години</p>
+          </article>
+          <article class="card">
+            <h3>Період</h3>
+            <p class="card__value">7 днів</p>
+            <p>1–7 грудня 2026</p>
+          </article>
+          <article class="card">
+            <h3>Точки</h3>
+            <p class="card__value">6</p>
+            <p>Вимірювальних точок</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2>Напрями роботи</h2>
+        <div class="services-grid">
+          <article class="card">
+            <h3>Житлові комплекси</h3>
+            <p>Вимірювання нічного та денного шуму, документи для звернень.</p>
+          </article>
+          <article class="card">
+            <h3>Офісні центри</h3>
+            <p>Оцінка комфорту робочих місць та впливу обладнання.</p>
+          </article>
+          <article class="card">
+            <h3>Підприємства</h3>
+            <p>Контроль нормативів шуму на межі санітарної зони.</p>
+          </article>
+          <article class="card">
+            <h3>Масові заходи</h3>
+            <p>Моніторинг рівня звуку під час концертів і фестивалів.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <aside class="warning">
+          <h2>Попередження</h2>
+          <p>Тривала дія шуму понад 70 дБ шкодить слуху. Нічні норми для житлових приміщень — не більше 40 дБ, тому перевищення варто фіксувати вимірюваннями.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="log">
+      <div class="container">
+        <h2>Останні вимірювання</h2>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr><th>Дата</th><th>Місце</th><th>Рівень</th><th>Статус</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>06.12.2026</td><td>вул. Сонячна</td><td>52 дБ</td><td class="status-ok">Норма</td></tr>
+              <tr><td>05.12.2026</td><td>пр. Свободи</td><td>74 дБ</td><td class="status-bad">Перевищення</td></tr>
+              <tr><td>04.12.2026</td><td>вул. Городоцька</td><td>68 дБ</td><td class="status-bad">Перевищення</td></tr>
+              <tr><td>03.12.2026</td><td>Стрийський парк</td><td>44 дБ</td><td class="status-ok">Норма</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <div class="container">
+        <h2>Замовити дослідження</h2>
+        <form class="form" action="#" method="get">
+          <div class="form__fields">
+            <div class="form__group">
+              <label for="client-name">Ім'я</label>
+              <input type="text" id="client-name" name="name" required>
+            </div>
+            <div class="form__group">
+              <label for="client-email">Email</label>
+              <input type="email" id="client-email" name="email" required>
+            </div>
+            <div class="form__group">
+              <label for="object-type">Тип об'єкта</label>
+              <select id="object-type" name="object">
+                <option>Житловий комплекс</option>
+                <option>Офісний центр</option>
+                <option>Підприємство</option>
+                <option>Масовий захід</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="period">Період</label>
+              <input type="text" id="period" name="period">
+            </div>
+          </div>
+          <div class="form__description">
+            <label for="details">Опис</label>
+            <textarea id="details" name="details" rows="5"></textarea>
+            <button class="button" type="submit">Надіслати заявку</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Акустична варта · info@acoustic-watch.example · © 2026</p>
+      <nav class="footer__nav">
+        <a href="#monitoring">Моніторинг</a>
+        <a href="#services">Напрями</a>
+        <a href="#order">Замовити</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
