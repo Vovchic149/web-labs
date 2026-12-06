@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1f2d3d;
+  background: #eef2f6;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+  color: #12344d;
+}
+
+h2 {
+  font-size: 26px;
+  border-bottom: 2px solid #2c7da0;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+p {
+  color: darkslategray;
+}
+
+.site-header {
+  background: #12344d;
+  padding: 24px 40px;
+  text-align: center;
+  border-bottom: 4px solid #2c7da0;
+}
+
+#site-title {
+  color: #ffffff;
+  font-size: 40px;
+  margin: 0;
+}
+
+.slogan {
+  color: #bcd6e6;
+  margin: 6px 0 16px;
+}
+
+.main-nav .nav-link {
+  display: inline-block;
+  padding: 8px 16px;
+  margin: 4px;
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #2c7da0;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.main-nav .nav-link:hover {
+  background: #2c7da0;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.section {
+  background: #ffffff;
+  margin: 20px 0;
+  padding: 20px 28px;
+  border: 1px solid #cfd8e0;
+  border-radius: 8px;
+}
+
+#company-description {
+  padding: 20px;
+  background: #e3f1f8;
+  border-left: 5px solid #2c7da0;
+}
+
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 290px;
+  height: 200px;
+  margin: 10px;
+  padding: 16px;
+  border: 2px solid #9fc3d6;
+  border-radius: 10px;
+  background: #f7fbfd;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(18, 52, 77, 0.25);
+}
+
+.measurement-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 290px;
+  height: 210px;
+  padding: 20px 16px 16px;
+  border: 3px solid #2c7da0;
+  margin: 10px;
+}
+
+.status-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+  color: #ffffff;
+  background: #2e8b57;
+  border-radius: 10px;
+}
+
+.level {
+  font-size: 22px;
+  color: #b3261e;
+}
+
+.service-card {
+  height: 150px;
+  background: #fffbe9;
+  border-color: #e0c870;
+}
+
+/* Навмисний конфлікт правил: однакова специфічність (клас), перемагає пізніше правило */
+.card {
+  background: #fff4f4;
+}
+
+/* Специфічність .service-card.card (2 класи) вища за .card, тому фон жовтий, а не рожевий */
+.service-card.card {
+  background: #fffbe9;
+}
+
+.warning {
+  position: relative;
+  margin: 20px 0;
+  padding: 16px 20px 16px 70px;
+  background: #fff0cf;
+  border: 2px solid #e09b00;
+  border-radius: 8px;
+}
+
+.warning h2 {
+  border-bottom: none;
+  margin-top: 0;
+  font-size: 22px;
+  color: #8a5a00;
+}
+
+/* #warning p (id + елемент) перемагає загальне правило p { color: darkslategray; } */
+#warning p {
+  color: #5c3b00;
+  margin: 0;
+}
+
+.status-mark {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  background: #e09b00;
+  border-radius: 50%;
+}
+
+.sensor-icon {
+  width: 60px;
+  height: 60px;
+  margin: 20px auto 10px;
+  background: #2c7da0;
+  border: 4px solid #12344d;
+  border-radius: 50%;
+  transform: rotate(45deg) scale(1.1);
+}
+
+.log-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.log-table th, .log-table td {
+  padding: 8px 12px;
+  border: 1px solid #cfd8e0;
+  text-align: left;
+}
+
+.log-table th {
+  background: #12344d;
+  color: #ffffff;
+}
+
+td.ok {
+  color: #2e8b57;
+  font-weight: bold;
+}
+
+td.bad {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+.order-form label {
+  display: inline-block;
+  width: 110px;
+}
+
+input[type="text"], input[type="email"], select, textarea {
+  width: 300px;
+  padding: 6px 8px;
+  border: 1px solid #8aa6b8;
+  border-radius: 4px;
+}
+
+input[type="email"] {
+  border: 2px solid #2c7da0;
+}
+
+.order-button {
+  padding: 10px 24px;
+  font-size: 16px;
+  color: #ffffff;
+  background: #2c7da0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.order-button:hover {
+  background: #b3261e;
+}
+
+.site-footer {
+  margin-top: 30px;
+  padding: 16px 40px;
+  text-align: center;
+  background: #12344d;
+}
+
+.site-footer p {
+  margin: 4px 0;
+  color: #bcd6e6;
+}
